@@ -1,5 +1,7 @@
 # timegap3
 
+[![test](https://github.com/s25c1048zk-source/timegap3/actions/workflows/test.yml/badge.svg)](https://github.com/s25c1048zk-source/timegap3/actions/workflows/test.yml)
+
 ## 導入方法
 
 ```bash

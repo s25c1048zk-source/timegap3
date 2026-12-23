@@ -5,8 +5,8 @@
 ## 導入方法
 
 ```bash
-$ git clone https://github.com/s25c1048zk-source/timegap3.git
-$ cd timegap3
+git clone https://github.com/s25c1048zk-source/timegap3.git
+cd timegap3
 ```
 ## 概要
 
@@ -74,7 +74,7 @@ $ cd timegap3
 ## テスト方法
 
 ```bash
-$ bash test_timegap.bash
+bash test_timegap.bash
 ```
 
 すべてのテストに成功すると、最後に `OK` が表示されます。
